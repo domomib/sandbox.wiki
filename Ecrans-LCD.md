@@ -1,6 +1,6 @@
 # Notes et lien vers les datasheet
 
-### Ecran LCD 
+### Ecrans LCD 
 * Modèle LCR2004 : LCR2004AATAR1-2Y
 
 La seule information trouvée est pour un autre modèle
