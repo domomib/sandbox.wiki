@@ -2,7 +2,7 @@
 
 
 ### Datasheet composants
-* [Ecran LCD](https://github.com/domomib/sandbox/wiki/Composants-électronique)
+* [Ecran LCD](https://github.com/domomib/sandbox/wiki/Ecrans-LCD)
 
 ### Recueil matériel
 
