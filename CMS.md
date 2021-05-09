@@ -8,3 +8,10 @@
 
 # Composants
 taille des composants pour un humain 1206 maximum 0805
+Info sur les resistances : 
+Classe 5% en série E-24 : Le premier et le deuxième sont les chiffres significatifs et le troisième, le nombre de zéros.
+`La lettre "r" remplace le point décimal.`
+`Exemple : 122 = 1200 = 1,2 kohms`
+`R022 = 0,022 ohms`
+
+Classe 1% en série E-96 : Les trois premiers chiffres sont les chiffres significatifs et le quatrième, le nombre de zéros.
