@@ -10,11 +10,8 @@
 * [Lien utiles ](https://github.com/domomib/sandbox/wiki/LiensUtiles)
 
 ### Projets
-
 * [Alimentation DIY](https://github.com/domomib/sandbox/wiki/Alimentations)
 * [Les CMS ](https://github.com/domomib/sandbox/wiki/CMS)
 
 ### Divers
-
-
 * [Librairies](https://github.com/domomib/sandbox/wiki/Librairies) 
