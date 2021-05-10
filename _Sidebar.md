@@ -16,4 +16,5 @@
 
 ### Divers
 
-* Librairies [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore)
+
+* [Librairies](https://github.com/domomib/sandbox/wiki/Librairies) 
