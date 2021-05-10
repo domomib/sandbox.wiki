@@ -13,3 +13,7 @@
 
 * [Alimentation DIY](https://github.com/domomib/sandbox/wiki/Alimentations)
 * [Les CMS ](https://github.com/domomib/sandbox/wiki/CMS)
+
+### Divers
+
+* Librairies [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore)
