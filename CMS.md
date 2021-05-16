@@ -7,7 +7,7 @@
 * tresse à dessouder avec flux 2 à 3mm de largeur
 
 ## Composants
-taille des composants pour un humain 1206 maximum 0805
+taille des composants humainement soudable 1206 minimum 0805
 
 NOTE: Info sur les resistances : 
 
